@@ -6,6 +6,21 @@
       "updatedAt": "2026-11-02T17:41:33Z"
     },
     {
+      "name": "doh",
+      "description": "Spark an argument. Realize you\u2019re wrong. Say the word.",
+      "updatedAt": "2026-11-05T04:40:34Z"
+    },
+    {
+      "name": "backpocket",
+      "description": "Some scripts that I'd like to keep in my backpocket",
+      "updatedAt": "2026-10-07T09:04:13Z"
+    },
+    {
+      "name": "second-brain",
+      "description": "A personal knowledge base and second brain",
+      "updatedAt": "2026-11-01T12:43:42Z"
+    },
+    {
       "name": "ghpm",
       "description": "Github project management pipeline",
       "updatedAt": "2026-11-07T04:37:11Z"
@@ -16,19 +31,9 @@
       "updatedAt": "2026-11-06T15:25:14Z"
     },
     {
-      "name": "doh",
-      "description": "Spark an argument. Realize you\u2019re wrong. Say the word.",
-      "updatedAt": "2026-11-05T04:40:34Z"
-    },
-    {
       "name": "journals",
       "description": "Log book of my personal decision making, learnings and mistakes",
       "updatedAt": "2026-11-02T06:10:19Z"
-    },
-    {
-      "name": "second-brain",
-      "description": "A personal knowledge base and second brain",
-      "updatedAt": "2026-11-01T12:43:42Z"
     },
     {
       "name": "Theseus",
@@ -49,11 +54,6 @@
       "name": "technical-writing",
       "description": "Repository to practice technical writing and update it daily (ideally)",
       "updatedAt": "2026-10-11T13:38:52Z"
-    },
-    {
-      "name": "backpocket",
-      "description": "Some scripts that I'd like to keep in my backpocket",
-      "updatedAt": "2026-10-07T09:04:13Z"
     },
     {
       "name": "vent",
@@ -83,7 +83,7 @@
     {
       "name": "DORA",
       "description": "DORA (Data Oriented Report Automator) automates Exploratory Data Analysis (EDA) to help you effortlessly explore datasets. Generate insightful statistics, visualizations, and reports with just a click! Streamline your data exploration workflow and uncover trends, patterns, and relationships in your data with ease.",
-      "updatedAt": "2026-11-18T09:32:41Z"
+      "updatedAt": "2026-11-21T17:12:08Z"
     },
     {
       "name": "TrueML",
@@ -370,12 +370,6 @@
     },
     {
       "repo_name": "portfolio",
-      "issue_number": "152",
-      "title": "add elenchus and ghpm to the project section",
-      "labels": ""
-    },
-    {
-      "repo_name": "portfolio",
       "issue_number": "135",
       "title": "Code snippet for public commits per day",
       "labels": "documentation, enhancement, good first issue, frontend"
@@ -393,22 +387,22 @@
       "labels": "enhancement"
     },
     {
-      "repo_name": "ghpm",
-      "issue_number": "28",
-      "title": "[CI Optimization & Hardening]: ghpm",
+      "repo_name": "backpocket",
+      "issue_number": "13",
+      "title": "[CI Optimization & Hardening]: backpocket",
       "labels": ""
     },
     {
-      "repo_name": "doh",
-      "issue_number": "46",
-      "title": "[CI Optimization & Hardening]: doh",
+      "repo_name": "backpocket",
+      "issue_number": "12",
+      "title": "update the pyproject toml default template",
       "labels": ""
     },
     {
-      "repo_name": "journals",
-      "issue_number": "33",
-      "title": "[CI Optimization & Hardening]: journals",
-      "labels": ""
+      "repo_name": "backpocket",
+      "issue_number": "11",
+      "title": "make mkdocs",
+      "labels": "documentation"
     },
     {
       "repo_name": "second-brain",
@@ -507,6 +501,18 @@
       "labels": ""
     },
     {
+      "repo_name": "ghpm",
+      "issue_number": "28",
+      "title": "[CI Optimization & Hardening]: ghpm",
+      "labels": ""
+    },
+    {
+      "repo_name": "journals",
+      "issue_number": "33",
+      "title": "[CI Optimization & Hardening]: journals",
+      "labels": ""
+    },
+    {
       "repo_name": "Theseus",
       "issue_number": "110",
       "title": "[CI Optimization & Hardening]: Theseus",
@@ -601,24 +607,6 @@
       "issue_number": "3",
       "title": "UI version improvements",
       "labels": "enhancement"
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "13",
-      "title": "[CI Optimization & Hardening]: backpocket",
-      "labels": ""
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "12",
-      "title": "update the pyproject toml default template",
-      "labels": ""
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "11",
-      "title": "make mkdocs",
-      "labels": "documentation"
     },
     {
       "repo_name": "vent",
@@ -4783,6 +4771,17 @@
       "concentration_pct": 47.0,
       "opened": 0,
       "closed": 1
+    },
+    {
+      "date": "2026-11-28",
+      "iso_week": "2026-W48",
+      "total_repos": 72,
+      "total_issues": 115,
+      "active_repos": 37,
+      "zero_repos": 35,
+      "concentration_pct": 47.8,
+      "opened": 0,
+      "closed": 2
     }
   ]
 }

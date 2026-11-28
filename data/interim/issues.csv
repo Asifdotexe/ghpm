@@ -1,12 +1,11 @@
 repo_name,issue_number,title,labels
 portfolio,155,[CI Optimization & Hardening]: portfolio,
-portfolio,152,add elenchus and ghpm to the project section,
 portfolio,135,Code snippet for public commits per day,"documentation, enhancement, good first issue, frontend"
 portfolio,127,add public speaking and educator optimisations,"enhancement, SEO"
 portfolio,105,implement radar graph for skills,enhancement
-ghpm,28,[CI Optimization & Hardening]: ghpm,
-doh,46,[CI Optimization & Hardening]: doh,
-journals,33,[CI Optimization & Hardening]: journals,
+backpocket,13,[CI Optimization & Hardening]: backpocket,
+backpocket,12,update the pyproject toml default template,
+backpocket,11,make mkdocs,documentation
 second-brain,233,Fix codebase,feature-request
 second-brain,232,Set up profile on,
 second-brain,231,[CI Optimization & Hardening]: second-brain,
@@ -23,6 +22,8 @@ second-brain,170,Quantum entanglement or spooky action at a distance,feature-req
 second-brain,161,reproduce a ml paper,
 second-brain,137,CUDA,
 second-brain,102,User based accent selection,
+ghpm,28,[CI Optimization & Hardening]: ghpm,
+journals,33,[CI Optimization & Hardening]: journals,
 Theseus,110,[CI Optimization & Hardening]: Theseus,
 Theseus,108,Provide one-line VM bootstrapping script and updated onboarding documentation,"enhancement, v2.1.0"
 Theseus,107,Unify configuration management and eliminate public/theseus.config.json drift,"enhancement, v2.1.0"
@@ -39,9 +40,6 @@ Elenchus,19,[CI Optimization & Hardening]: Elenchus,
 Elenchus,15,explore faster-whisper to cactus-whistle migration,
 Elenchus,7,add functionality to hear external audio,enhancement
 Elenchus,3,UI version improvements,enhancement
-backpocket,13,[CI Optimization & Hardening]: backpocket,
-backpocket,12,update the pyproject toml default template,
-backpocket,11,make mkdocs,documentation
 vent,1,implement praw when api key arrives,"enhancement, good first issue"
 tram,1,"TRAM MVP (install, remove, list, check) using Python Standard Library",
 SERPENT,33,[CI Optimization & Hardening]: SERPENT,
