@@ -1,9 +1,11 @@
 repo_name,issue_number,title,labels
+second-brain,232,Set up profile on,
+second-brain,161,reproduce a ml paper,
+ghpm,28,[CI Optimization & Hardening]: ghpm,
 portfolio,155,[CI Optimization & Hardening]: portfolio,
 portfolio,135,Code snippet for public commits per day,"documentation, enhancement, good first issue, frontend"
 portfolio,127,add public speaking and educator optimisations,"enhancement, SEO"
 portfolio,105,implement radar graph for skills,enhancement
-yoink,6,brainstorm implementation into CLI tools,
 Theseus,110,[CI Optimization & Hardening]: Theseus,
 Theseus,108,Provide one-line VM bootstrapping script and updated onboarding documentation,"enhancement, v2.1.0"
 Theseus,107,Unify configuration management and eliminate public/theseus.config.json drift,"enhancement, v2.1.0"
@@ -22,26 +24,6 @@ Elenchus,19,[CI Optimization & Hardening]: Elenchus,
 Elenchus,15,explore faster-whisper to cactus-whistle migration,
 Elenchus,7,add functionality to hear external audio,enhancement
 Elenchus,3,UI version improvements,enhancement
-ghpm,28,[CI Optimization & Hardening]: ghpm,
-second-brain,238,Godles's incompleteness theorem,feature-request
-second-brain,237,FastAnything,feature-request
-second-brain,236,CI prompt ,feature-request
-second-brain,233,Fix codebase,feature-request
-second-brain,232,Set up profile on,
-second-brain,231,[CI Optimization & Hardening]: second-brain,
-second-brain,227,Add notes about this ,feature-request
-second-brain,224,Mary room thought experiment,feature-request
-second-brain,194,Ken thompson: Malicious code in compiler,feature-request
-second-brain,193,Read this article on package manager,feature-request
-second-brain,187,Learn about this,feature-request
-second-brain,178,ML Metrics,feature-request
-second-brain,177,Waldorf education system,feature-request
-second-brain,173,Dry vs Wet,feature-request
-second-brain,172,Evolutionary architecture,feature-request
-second-brain,170,Quantum entanglement or spooky action at a distance,feature-request
-second-brain,161,reproduce a ml paper,
-second-brain,137,CUDA,
-second-brain,102,User based accent selection,
 journals,33,[CI Optimization & Hardening]: journals,
 uroboro,3,[CI Optimization & Hardening]: uroboro,
 vent,1,implement praw when api key arrives,"enhancement, good first issue"

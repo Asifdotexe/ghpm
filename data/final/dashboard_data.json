@@ -1,19 +1,29 @@
 {
   "repos": [
     {
+      "name": "second-brain",
+      "description": "A personal knowledge base and second brain",
+      "updatedAt": "2026-11-01T12:43:42Z"
+    },
+    {
+      "name": "yoink",
+      "description": "Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",
+      "updatedAt": "2026-12-05T08:28:27Z"
+    },
+    {
+      "name": "ghpm",
+      "description": "Github project management pipeline",
+      "updatedAt": "2026-11-07T04:37:11Z"
+    },
+    {
       "name": "portfolio",
       "description": " Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",
       "updatedAt": "2026-11-02T17:41:33Z"
     },
     {
-      "name": "yoink",
-      "description": "Yoink is a CLI tool and FastAPI backend that bundles, sanitizes, and visualizes codebases for Large Language Model (LLM) contexts. It optimizes token consumption by packing directories into structured Markdown while actively preventing compliance and security leaks.",
-      "updatedAt": "2026-11-29T15:35:47Z"
-    },
-    {
       "name": "Theseus",
       "description": "Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.",
-      "updatedAt": "2026-11-01T06:35:50Z"
+      "updatedAt": "2026-12-05T10:03:45Z"
     },
     {
       "name": "kya-ray",
@@ -31,19 +41,9 @@
       "updatedAt": "2026-10-17T13:07:26Z"
     },
     {
-      "name": "ghpm",
-      "description": "Github project management pipeline",
-      "updatedAt": "2026-11-07T04:37:11Z"
-    },
-    {
       "name": "doh",
       "description": "Spark an argument. Realize you\u2019re wrong. Say the word.",
       "updatedAt": "2026-11-05T04:40:34Z"
-    },
-    {
-      "name": "second-brain",
-      "description": "A personal knowledge base and second brain",
-      "updatedAt": "2026-11-01T12:43:42Z"
     },
     {
       "name": "happy-birthday-jivisha",
@@ -368,6 +368,24 @@
   ],
   "issues": [
     {
+      "repo_name": "second-brain",
+      "issue_number": "232",
+      "title": "Set up profile on",
+      "labels": ""
+    },
+    {
+      "repo_name": "second-brain",
+      "issue_number": "161",
+      "title": "reproduce a ml paper",
+      "labels": ""
+    },
+    {
+      "repo_name": "ghpm",
+      "issue_number": "28",
+      "title": "[CI Optimization & Hardening]: ghpm",
+      "labels": ""
+    },
+    {
       "repo_name": "portfolio",
       "issue_number": "155",
       "title": "[CI Optimization & Hardening]: portfolio",
@@ -390,12 +408,6 @@
       "issue_number": "105",
       "title": "implement radar graph for skills",
       "labels": "enhancement"
-    },
-    {
-      "repo_name": "yoink",
-      "issue_number": "6",
-      "title": "brainstorm implementation into CLI tools",
-      "labels": ""
     },
     {
       "repo_name": "Theseus",
@@ -504,126 +516,6 @@
       "issue_number": "3",
       "title": "UI version improvements",
       "labels": "enhancement"
-    },
-    {
-      "repo_name": "ghpm",
-      "issue_number": "28",
-      "title": "[CI Optimization & Hardening]: ghpm",
-      "labels": ""
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "238",
-      "title": "Godles's incompleteness theorem",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "237",
-      "title": "FastAnything",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "236",
-      "title": "CI prompt ",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "233",
-      "title": "Fix codebase",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "232",
-      "title": "Set up profile on",
-      "labels": ""
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "231",
-      "title": "[CI Optimization & Hardening]: second-brain",
-      "labels": ""
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "227",
-      "title": "Add notes about this ",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "224",
-      "title": "Mary room thought experiment",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "194",
-      "title": "Ken thompson: Malicious code in compiler",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "193",
-      "title": "Read this article on package manager",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "187",
-      "title": "Learn about this",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "178",
-      "title": "ML Metrics",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "177",
-      "title": "Waldorf education system",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "173",
-      "title": "Dry vs Wet",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "172",
-      "title": "Evolutionary architecture",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "170",
-      "title": "Quantum entanglement or spooky action at a distance",
-      "labels": "feature-request"
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "161",
-      "title": "reproduce a ml paper",
-      "labels": ""
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "137",
-      "title": "CUDA",
-      "labels": ""
-    },
-    {
-      "repo_name": "second-brain",
-      "issue_number": "102",
-      "title": "User based accent selection",
-      "labels": ""
     },
     {
       "repo_name": "journals",
@@ -4798,12 +4690,12 @@
       "date": "2026-12-05",
       "iso_week": "2026-W49",
       "total_repos": 73,
-      "total_issues": 116,
-      "active_repos": 37,
-      "zero_repos": 36,
-      "concentration_pct": 50.0,
-      "opened": 3,
-      "closed": 2
+      "total_issues": 98,
+      "active_repos": 36,
+      "zero_repos": 37,
+      "concentration_pct": 45.9,
+      "opened": 0,
+      "closed": 18
     }
   ]
 }

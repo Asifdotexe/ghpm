@@ -1,13 +1,13 @@
 name,description,updatedAt
+second-brain,A personal knowledge base and second brain,2026-11-01T12:43:42Z
+yoink,"Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",2026-12-05T08:28:27Z
+ghpm,Github project management pipeline,2026-11-07T04:37:11Z
 portfolio," Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",2026-11-02T17:41:33Z
-yoink,"Yoink is a CLI tool and FastAPI backend that bundles, sanitizes, and visualizes codebases for Large Language Model (LLM) contexts. It optimizes token consumption by packing directories into structured Markdown while actively preventing compliance and security leaks.",2026-11-29T15:35:47Z
-Theseus,Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.,2026-11-01T06:35:50Z
+Theseus,Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.,2026-12-05T10:03:45Z
 kya-ray,A contextual understanding layer for your digital world.,2026-11-30T11:10:24Z
 backpocket,Some scripts that I'd like to keep in my backpocket,2026-10-07T09:04:13Z
 Elenchus,Elenchus is an offline debate analysis and fallacy detection engine designed for live conversations and recorded speech.,2026-10-17T13:07:26Z
-ghpm,Github project management pipeline,2026-11-07T04:37:11Z
 doh,Spark an argument. Realize you’re wrong. Say the word.,2026-11-05T04:40:34Z
-second-brain,A personal knowledge base and second brain,2026-11-01T12:43:42Z
 happy-birthday-jivisha,,2026-11-06T15:25:14Z
 journals,"Log book of my personal decision making, learnings and mistakes",2026-11-02T06:10:19Z
 uroboro,Let python eat it's tail and help us understand the code better and faster,2026-10-18T06:05:43Z
