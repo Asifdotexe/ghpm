@@ -1,6 +1,6 @@
 repo_name,issue_number,title,labels
+backpocket,11,make mkdocs,documentation
 second-brain,232,Set up profile on,
-second-brain,161,reproduce a ml paper,
 ghpm,28,[CI Optimization & Hardening]: ghpm,
 portfolio,155,[CI Optimization & Hardening]: portfolio,
 portfolio,135,Code snippet for public commits per day,"documentation, enhancement, good first issue, frontend"
@@ -17,9 +17,6 @@ Theseus,102,v2.1.0: Developer Experience Enchancement,"enhancement, v2.1.0"
 Theseus,75,make the ui responsive,"enhancement, ui/ux"
 Theseus,30,Star summary,enhancement
 Theseus,27,feat: support for local repository paths,enhancement
-backpocket,13,[CI Optimization & Hardening]: backpocket,
-backpocket,12,update the pyproject toml default template,
-backpocket,11,make mkdocs,documentation
 Elenchus,19,[CI Optimization & Hardening]: Elenchus,
 Elenchus,15,explore faster-whisper to cactus-whistle migration,
 Elenchus,7,add functionality to hear external audio,enhancement
@@ -27,7 +24,6 @@ Elenchus,3,UI version improvements,enhancement
 journals,33,[CI Optimization & Hardening]: journals,
 uroboro,3,[CI Optimization & Hardening]: uroboro,
 vent,1,implement praw when api key arrives,"enhancement, good first issue"
-tram,1,"TRAM MVP (install, remove, list, check) using Python Standard Library",
 SERPENT,33,[CI Optimization & Hardening]: SERPENT,
 SERPENT,31,make library that can explain a function it is passed onto,enhancement
 SERPENT,26,implement english to flow chart,enhancement
@@ -72,18 +68,6 @@ open-see-wee,31,Add argparser support,
 WhatsTheSource,4,Add the title to the result,
 WhatsTheSource,3,Making the MVP,
 LittleLogger,22,"Test if we support GridSearch and things like ""Multithreading"" / ""Multiprocessing""",documentation
-playground-repo,21,Learn and understand lean programming,
-playground-repo,20,Play around with RShiny,
-playground-repo,16,Play around with Numba,
-playground-repo,15,Explore PyPy interpreter,
-playground-repo,14,Check the yield function instead of return,
-playground-repo,13,Try Py Narrative,test
-playground-repo,12,Try POML,test
-playground-repo,10,Markdown to image,test
-playground-repo,8,Try GPT researcher,
-playground-repo,7,Explore sound based AI algorithms,test
-playground-repo,5,try ELI5,
-playground-repo,3,try pypalette,
 PlateScribe,20,enchaning the model output,
 StoDir,45,Use Cython for train.py,enhancement
 StoDir,43,data acquisition,

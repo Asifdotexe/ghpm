@@ -1,19 +1,29 @@
 {
   "repos": [
     {
+      "name": "backpocket",
+      "description": "Some scripts that I'd like to keep in my backpocket",
+      "updatedAt": "2026-10-07T09:04:13Z"
+    },
+    {
+      "name": "proof-of-paper",
+      "description": "Coding up ML papers from scratch to see if the math works, what details they left out, and if the numbers actually hold up when you run them yourself.",
+      "updatedAt": "2026-12-05T11:13:59Z"
+    },
+    {
       "name": "second-brain",
       "description": "A personal knowledge base and second brain",
       "updatedAt": "2026-11-01T12:43:42Z"
     },
     {
-      "name": "yoink",
-      "description": "Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",
-      "updatedAt": "2026-12-05T08:28:27Z"
-    },
-    {
       "name": "ghpm",
       "description": "Github project management pipeline",
       "updatedAt": "2026-11-07T04:37:11Z"
+    },
+    {
+      "name": "yoink",
+      "description": "Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",
+      "updatedAt": "2026-12-05T13:30:16Z"
     },
     {
       "name": "portfolio",
@@ -23,17 +33,12 @@
     {
       "name": "Theseus",
       "description": "Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.",
-      "updatedAt": "2026-12-05T10:03:45Z"
+      "updatedAt": "2026-12-05T14:17:13Z"
     },
     {
       "name": "kya-ray",
       "description": "A contextual understanding layer for your digital world.",
       "updatedAt": "2026-11-30T11:10:24Z"
-    },
-    {
-      "name": "backpocket",
-      "description": "Some scripts that I'd like to keep in my backpocket",
-      "updatedAt": "2026-10-07T09:04:13Z"
     },
     {
       "name": "Elenchus",
@@ -69,11 +74,6 @@
       "name": "vent",
       "description": "vent is a CLI and TUI tool designed to identify, collect, and explore developer frustrations across Reddit. By combining automated scraping, heuristic filtering, and an interactive terminal dashboard, vent helps you transform community noise into a structured pipeline of product insights.",
       "updatedAt": "2026-08-04T06:13:25Z"
-    },
-    {
-      "name": "tram",
-      "description": "Terminal Router for Agent Modules",
-      "updatedAt": "2026-08-14T11:10:24Z"
     },
     {
       "name": "SERPENT",
@@ -368,15 +368,15 @@
   ],
   "issues": [
     {
-      "repo_name": "second-brain",
-      "issue_number": "232",
-      "title": "Set up profile on",
-      "labels": ""
+      "repo_name": "backpocket",
+      "issue_number": "11",
+      "title": "make mkdocs",
+      "labels": "documentation"
     },
     {
       "repo_name": "second-brain",
-      "issue_number": "161",
-      "title": "reproduce a ml paper",
+      "issue_number": "232",
+      "title": "Set up profile on",
       "labels": ""
     },
     {
@@ -476,24 +476,6 @@
       "labels": "enhancement"
     },
     {
-      "repo_name": "backpocket",
-      "issue_number": "13",
-      "title": "[CI Optimization & Hardening]: backpocket",
-      "labels": ""
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "12",
-      "title": "update the pyproject toml default template",
-      "labels": ""
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "11",
-      "title": "make mkdocs",
-      "labels": "documentation"
-    },
-    {
       "repo_name": "Elenchus",
       "issue_number": "19",
       "title": "[CI Optimization & Hardening]: Elenchus",
@@ -534,12 +516,6 @@
       "issue_number": "1",
       "title": "implement praw when api key arrives",
       "labels": "enhancement, good first issue"
-    },
-    {
-      "repo_name": "tram",
-      "issue_number": "1",
-      "title": "TRAM MVP (install, remove, list, check) using Python Standard Library",
-      "labels": ""
     },
     {
       "repo_name": "SERPENT",
@@ -804,78 +780,6 @@
       "issue_number": "22",
       "title": "Test if we support GridSearch and things like \"Multithreading\" / \"Multiprocessing\"",
       "labels": "documentation"
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "21",
-      "title": "Learn and understand lean programming",
-      "labels": ""
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "20",
-      "title": "Play around with RShiny",
-      "labels": ""
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "16",
-      "title": "Play around with Numba",
-      "labels": ""
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "15",
-      "title": "Explore PyPy interpreter",
-      "labels": ""
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "14",
-      "title": "Check the yield function instead of return",
-      "labels": ""
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "13",
-      "title": "Try Py Narrative",
-      "labels": "test"
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "12",
-      "title": "Try POML",
-      "labels": "test"
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "10",
-      "title": "Markdown to image",
-      "labels": "test"
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "8",
-      "title": "Try GPT researcher",
-      "labels": ""
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "7",
-      "title": "Explore sound based AI algorithms",
-      "labels": "test"
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "5",
-      "title": "try ELI5",
-      "labels": ""
-    },
-    {
-      "repo_name": "playground-repo",
-      "issue_number": "3",
-      "title": "try pypalette",
-      "labels": ""
     },
     {
       "repo_name": "PlateScribe",
@@ -4690,12 +4594,12 @@
       "date": "2026-12-05",
       "iso_week": "2026-W49",
       "total_repos": 73,
-      "total_issues": 98,
-      "active_repos": 36,
-      "zero_repos": 37,
-      "concentration_pct": 45.9,
+      "total_issues": 82,
+      "active_repos": 34,
+      "zero_repos": 39,
+      "concentration_pct": 45.1,
       "opened": 0,
-      "closed": 18
+      "closed": 16
     }
   ]
 }
