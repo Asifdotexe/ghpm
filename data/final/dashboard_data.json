@@ -6,9 +6,19 @@
       "updatedAt": "2026-11-02T17:41:33Z"
     },
     {
-      "name": "doh",
-      "description": "Spark an argument. Realize you\u2019re wrong. Say the word.",
-      "updatedAt": "2026-11-05T04:40:34Z"
+      "name": "yoink",
+      "description": "Yoink is a CLI tool and FastAPI backend that bundles, sanitizes, and visualizes codebases for Large Language Model (LLM) contexts. It optimizes token consumption by packing directories into structured Markdown while actively preventing compliance and security leaks.",
+      "updatedAt": "2026-11-29T15:35:47Z"
+    },
+    {
+      "name": "Theseus",
+      "description": "Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.",
+      "updatedAt": "2026-11-01T06:35:50Z"
+    },
+    {
+      "name": "kya-ray",
+      "description": "A contextual understanding layer for your digital world.",
+      "updatedAt": "2026-11-30T11:10:24Z"
     },
     {
       "name": "backpocket",
@@ -16,14 +26,24 @@
       "updatedAt": "2026-10-07T09:04:13Z"
     },
     {
-      "name": "second-brain",
-      "description": "A personal knowledge base and second brain",
-      "updatedAt": "2026-11-01T12:43:42Z"
+      "name": "Elenchus",
+      "description": "Elenchus is an offline debate analysis and fallacy detection engine designed for live conversations and recorded speech.",
+      "updatedAt": "2026-10-17T13:07:26Z"
     },
     {
       "name": "ghpm",
       "description": "Github project management pipeline",
       "updatedAt": "2026-11-07T04:37:11Z"
+    },
+    {
+      "name": "doh",
+      "description": "Spark an argument. Realize you\u2019re wrong. Say the word.",
+      "updatedAt": "2026-11-05T04:40:34Z"
+    },
+    {
+      "name": "second-brain",
+      "description": "A personal knowledge base and second brain",
+      "updatedAt": "2026-11-01T12:43:42Z"
     },
     {
       "name": "happy-birthday-jivisha",
@@ -36,19 +56,9 @@
       "updatedAt": "2026-11-02T06:10:19Z"
     },
     {
-      "name": "Theseus",
-      "description": "Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.",
-      "updatedAt": "2026-11-01T06:35:50Z"
-    },
-    {
       "name": "uroboro",
       "description": "Let python eat it's tail and help us understand the code better and faster",
       "updatedAt": "2026-10-18T06:05:43Z"
-    },
-    {
-      "name": "Elenchus",
-      "description": "Elenchus is an offline debate analysis and fallacy detection engine designed for live conversations and recorded speech.",
-      "updatedAt": "2026-10-17T13:07:26Z"
     },
     {
       "name": "technical-writing",
@@ -71,11 +81,6 @@
       "updatedAt": "2026-02-11T07:36:42Z"
     },
     {
-      "name": "yoink",
-      "description": "Yoink is a CLI tool and FastAPI backend that bundles, sanitizes, and visualizes codebases for Large Language Model (LLM) contexts. It optimizes token consumption by packing directories into structured Markdown while actively preventing compliance and security leaks.",
-      "updatedAt": "2026-06-27T10:26:18Z"
-    },
-    {
       "name": "Natural-LangWiz",
       "description": "Natural LangWiz is a repository for exploring Natural Language Processing (NLP) techniques through Jupyter notebooks. It covers everything from text preprocessing and sentiment analysis to advanced transformer models. Dive in to see how we turn raw text into actionable insights with a touch of NLP wizardry!",
       "updatedAt": "2026-05-06T19:35:30Z"
@@ -83,7 +88,7 @@
     {
       "name": "DORA",
       "description": "DORA (Data Oriented Report Automator) automates Exploratory Data Analysis (EDA) to help you effortlessly explore datasets. Generate insightful statistics, visualizations, and reports with just a click! Streamline your data exploration workflow and uncover trends, patterns, and relationships in your data with ease.",
-      "updatedAt": "2026-11-21T17:12:08Z"
+      "updatedAt": "2026-11-30T03:00:20Z"
     },
     {
       "name": "TrueML",
@@ -387,6 +392,78 @@
       "labels": "enhancement"
     },
     {
+      "repo_name": "yoink",
+      "issue_number": "6",
+      "title": "brainstorm implementation into CLI tools",
+      "labels": ""
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "110",
+      "title": "[CI Optimization & Hardening]: Theseus",
+      "labels": ""
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "108",
+      "title": "Provide one-line VM bootstrapping script and updated onboarding documentation",
+      "labels": "enhancement, v2.1.0"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "107",
+      "title": "Unify configuration management and eliminate public/theseus.config.json drift",
+      "labels": "enhancement, v2.1.0"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "106",
+      "title": "Build independent tag and release milestone extraction module",
+      "labels": "enhancement, v2.1.0"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "105",
+      "title": "Create automated repository onboarding CLI (scripts.add_repo)",
+      "labels": "enhancement, v2.1.0"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "104",
+      "title": "Build secure GitHub authentication setup and credential manager",
+      "labels": "enhancement, v2.1.0"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "103",
+      "title": "Implement automated engine binary release workflow and smart runtime fallback",
+      "labels": "enhancement, v2.1.0"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "102",
+      "title": "v2.1.0: Developer Experience Enchancement",
+      "labels": "enhancement, v2.1.0"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "75",
+      "title": "make the ui responsive",
+      "labels": "enhancement, ui/ux"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "30",
+      "title": "Star summary",
+      "labels": "enhancement"
+    },
+    {
+      "repo_name": "Theseus",
+      "issue_number": "27",
+      "title": "feat: support for local repository paths",
+      "labels": "enhancement"
+    },
+    {
       "repo_name": "backpocket",
       "issue_number": "13",
       "title": "[CI Optimization & Hardening]: backpocket",
@@ -403,6 +480,54 @@
       "issue_number": "11",
       "title": "make mkdocs",
       "labels": "documentation"
+    },
+    {
+      "repo_name": "Elenchus",
+      "issue_number": "19",
+      "title": "[CI Optimization & Hardening]: Elenchus",
+      "labels": ""
+    },
+    {
+      "repo_name": "Elenchus",
+      "issue_number": "15",
+      "title": "explore faster-whisper to cactus-whistle migration",
+      "labels": ""
+    },
+    {
+      "repo_name": "Elenchus",
+      "issue_number": "7",
+      "title": "add functionality to hear external audio",
+      "labels": "enhancement"
+    },
+    {
+      "repo_name": "Elenchus",
+      "issue_number": "3",
+      "title": "UI version improvements",
+      "labels": "enhancement"
+    },
+    {
+      "repo_name": "ghpm",
+      "issue_number": "28",
+      "title": "[CI Optimization & Hardening]: ghpm",
+      "labels": ""
+    },
+    {
+      "repo_name": "second-brain",
+      "issue_number": "238",
+      "title": "Godles's incompleteness theorem",
+      "labels": "feature-request"
+    },
+    {
+      "repo_name": "second-brain",
+      "issue_number": "237",
+      "title": "FastAnything",
+      "labels": "feature-request"
+    },
+    {
+      "repo_name": "second-brain",
+      "issue_number": "236",
+      "title": "CI prompt ",
+      "labels": "feature-request"
     },
     {
       "repo_name": "second-brain",
@@ -501,112 +626,16 @@
       "labels": ""
     },
     {
-      "repo_name": "ghpm",
-      "issue_number": "28",
-      "title": "[CI Optimization & Hardening]: ghpm",
-      "labels": ""
-    },
-    {
       "repo_name": "journals",
       "issue_number": "33",
       "title": "[CI Optimization & Hardening]: journals",
       "labels": ""
     },
     {
-      "repo_name": "Theseus",
-      "issue_number": "110",
-      "title": "[CI Optimization & Hardening]: Theseus",
-      "labels": ""
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "108",
-      "title": "Provide one-line VM bootstrapping script and updated onboarding documentation",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "107",
-      "title": "Unify configuration management and eliminate public/theseus.config.json drift",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "106",
-      "title": "Build independent tag and release milestone extraction module",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "105",
-      "title": "Create automated repository onboarding CLI (scripts.add_repo)",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "104",
-      "title": "Build secure GitHub authentication setup and credential manager",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "103",
-      "title": "Implement automated engine binary release workflow and smart runtime fallback",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "102",
-      "title": "v2.1.0: Developer Experience Enchancement",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "75",
-      "title": "make the ui responsive",
-      "labels": "enhancement, ui/ux"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "30",
-      "title": "Star summary",
-      "labels": "enhancement"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "27",
-      "title": "feat: support for local repository paths",
-      "labels": "enhancement"
-    },
-    {
       "repo_name": "uroboro",
       "issue_number": "3",
       "title": "[CI Optimization & Hardening]: uroboro",
       "labels": ""
-    },
-    {
-      "repo_name": "Elenchus",
-      "issue_number": "19",
-      "title": "[CI Optimization & Hardening]: Elenchus",
-      "labels": ""
-    },
-    {
-      "repo_name": "Elenchus",
-      "issue_number": "15",
-      "title": "explore faster-whisper to cactus-whistle migration",
-      "labels": ""
-    },
-    {
-      "repo_name": "Elenchus",
-      "issue_number": "7",
-      "title": "add functionality to hear external audio",
-      "labels": "enhancement"
-    },
-    {
-      "repo_name": "Elenchus",
-      "issue_number": "3",
-      "title": "UI version improvements",
-      "labels": "enhancement"
     },
     {
       "repo_name": "vent",
@@ -637,24 +666,6 @@
       "issue_number": "26",
       "title": "implement english to flow chart",
       "labels": "enhancement"
-    },
-    {
-      "repo_name": "yoink",
-      "issue_number": "18",
-      "title": "[CI Optimization & Hardening]: yoink",
-      "labels": ""
-    },
-    {
-      "repo_name": "yoink",
-      "issue_number": "17",
-      "title": "ModuleNotFoundError: No module named 'yoink'",
-      "labels": "bug"
-    },
-    {
-      "repo_name": "yoink",
-      "issue_number": "6",
-      "title": "brainstorm implementation into CLI tools",
-      "labels": ""
     },
     {
       "repo_name": "Natural-LangWiz",
@@ -4781,6 +4792,17 @@
       "zero_repos": 35,
       "concentration_pct": 47.8,
       "opened": 0,
+      "closed": 2
+    },
+    {
+      "date": "2026-12-05",
+      "iso_week": "2026-W49",
+      "total_repos": 73,
+      "total_issues": 116,
+      "active_repos": 37,
+      "zero_repos": 36,
+      "concentration_pct": 50.0,
+      "opened": 3,
       "closed": 2
     }
   ]
