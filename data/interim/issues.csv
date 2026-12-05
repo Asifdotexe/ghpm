@@ -1,7 +1,7 @@
 repo_name,issue_number,title,labels
+ghpm,28,[CI Optimization & Hardening]: ghpm,
 backpocket,11,make mkdocs,documentation
 second-brain,232,Set up profile on,
-ghpm,28,[CI Optimization & Hardening]: ghpm,
 portfolio,155,[CI Optimization & Hardening]: portfolio,
 portfolio,135,Code snippet for public commits per day,"documentation, enhancement, good first issue, frontend"
 portfolio,127,add public speaking and educator optimisations,"enhancement, SEO"

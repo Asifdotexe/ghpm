@@ -1,8 +1,8 @@
 name,description,updatedAt
+ghpm,Github project management pipeline,2026-11-07T04:37:11Z
 backpocket,Some scripts that I'd like to keep in my backpocket,2026-10-07T09:04:13Z
 proof-of-paper,"Coding up ML papers from scratch to see if the math works, what details they left out, and if the numbers actually hold up when you run them yourself.",2026-12-05T11:13:59Z
 second-brain,A personal knowledge base and second brain,2026-11-01T12:43:42Z
-ghpm,Github project management pipeline,2026-11-07T04:37:11Z
 yoink,"Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",2026-12-05T13:30:16Z
 portfolio," Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",2026-11-02T17:41:33Z
 Theseus,Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.,2026-12-05T14:17:13Z

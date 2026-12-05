@@ -1,6 +1,11 @@
 {
   "repos": [
     {
+      "name": "ghpm",
+      "description": "Github project management pipeline",
+      "updatedAt": "2026-11-07T04:37:11Z"
+    },
+    {
       "name": "backpocket",
       "description": "Some scripts that I'd like to keep in my backpocket",
       "updatedAt": "2026-10-07T09:04:13Z"
@@ -14,11 +19,6 @@
       "name": "second-brain",
       "description": "A personal knowledge base and second brain",
       "updatedAt": "2026-11-01T12:43:42Z"
-    },
-    {
-      "name": "ghpm",
-      "description": "Github project management pipeline",
-      "updatedAt": "2026-11-07T04:37:11Z"
     },
     {
       "name": "yoink",
@@ -368,6 +368,12 @@
   ],
   "issues": [
     {
+      "repo_name": "ghpm",
+      "issue_number": "28",
+      "title": "[CI Optimization & Hardening]: ghpm",
+      "labels": ""
+    },
+    {
       "repo_name": "backpocket",
       "issue_number": "11",
       "title": "make mkdocs",
@@ -377,12 +383,6 @@
       "repo_name": "second-brain",
       "issue_number": "232",
       "title": "Set up profile on",
-      "labels": ""
-    },
-    {
-      "repo_name": "ghpm",
-      "issue_number": "28",
-      "title": "[CI Optimization & Hardening]: ghpm",
       "labels": ""
     },
     {
