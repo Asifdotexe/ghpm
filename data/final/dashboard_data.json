@@ -1,29 +1,14 @@
 {
   "repos": [
     {
-      "name": "ghpm",
-      "description": "Github project management pipeline",
-      "updatedAt": "2026-11-07T04:37:11Z"
-    },
-    {
-      "name": "backpocket",
-      "description": "Some scripts that I'd like to keep in my backpocket",
-      "updatedAt": "2026-10-07T09:04:13Z"
-    },
-    {
-      "name": "proof-of-paper",
-      "description": "Coding up ML papers from scratch to see if the math works, what details they left out, and if the numbers actually hold up when you run them yourself.",
-      "updatedAt": "2026-12-05T11:13:59Z"
-    },
-    {
       "name": "second-brain",
       "description": "A personal knowledge base and second brain",
       "updatedAt": "2026-11-01T12:43:42Z"
     },
     {
-      "name": "yoink",
-      "description": "Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",
-      "updatedAt": "2026-12-05T13:30:16Z"
+      "name": "theseus-dockyard",
+      "description": "The auxiliary repository for Theseus which will be eventually responsible for the data processing that Theseus does \ud83d\udea7 WIP \ud83d\udea7",
+      "updatedAt": "2026-12-12T10:20:07Z"
     },
     {
       "name": "portfolio",
@@ -31,9 +16,39 @@
       "updatedAt": "2026-11-02T17:41:33Z"
     },
     {
+      "name": "backpocket",
+      "description": "Some scripts that I'd like to keep in my backpocket",
+      "updatedAt": "2026-10-07T09:04:13Z"
+    },
+    {
+      "name": "yoink",
+      "description": "Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",
+      "updatedAt": "2026-12-05T13:30:16Z"
+    },
+    {
+      "name": "journals",
+      "description": "Log book of my personal decision making, learnings and mistakes",
+      "updatedAt": "2026-11-02T06:10:19Z"
+    },
+    {
+      "name": "WhatsNew",
+      "description": "",
+      "updatedAt": "2026-05-12T17:02:20Z"
+    },
+    {
+      "name": "ghpm",
+      "description": "Github project management pipeline",
+      "updatedAt": "2026-11-07T04:37:11Z"
+    },
+    {
+      "name": "proof-of-paper",
+      "description": "Coding up ML papers from scratch to see if the math works, what details they left out, and if the numbers actually hold up when you run them yourself.",
+      "updatedAt": "2026-12-05T11:13:59Z"
+    },
+    {
       "name": "Theseus",
       "description": "Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.",
-      "updatedAt": "2026-12-05T14:17:13Z"
+      "updatedAt": "2026-12-11T08:06:32Z"
     },
     {
       "name": "kya-ray",
@@ -54,11 +69,6 @@
       "name": "happy-birthday-jivisha",
       "description": "",
       "updatedAt": "2026-11-06T15:25:14Z"
-    },
-    {
-      "name": "journals",
-      "description": "Log book of my personal decision making, learnings and mistakes",
-      "updatedAt": "2026-11-02T06:10:19Z"
     },
     {
       "name": "uroboro",
@@ -136,11 +146,6 @@
       "updatedAt": "2026-06-14T12:03:44Z"
     },
     {
-      "name": "WhatsNew",
-      "description": "",
-      "updatedAt": "2026-05-12T17:02:20Z"
-    },
-    {
       "name": "adam-vs-muon-optimizer",
       "description": "Comparing the Adam and Muon optimiser based on convergence scaling,  ",
       "updatedAt": "2026-04-24T15:45:23Z"
@@ -173,7 +178,7 @@
     {
       "name": "RecommendationHaki",
       "description": "RecommendationHaki is a Python-based anime recommendation system that utilizes natural language processing (NLP) to suggest anime based on user preferences.",
-      "updatedAt": "2026-02-22T18:31:50Z"
+      "updatedAt": "2026-12-07T04:51:00Z"
     },
     {
       "name": "flowchart-library",
@@ -253,7 +258,7 @@
     {
       "name": "QuickVU",
       "description": "Quick VU: No-code, data cleaning analysis and visualization tool built on Streamlit. Quickly clean, visualize, explore, and understand data relationships and correlations with ease. Perfect for analysts, business users, and anyone looking to gain data insights\u2014without writing a single line of code.",
-      "updatedAt": "2026-02-01T05:16:56Z"
+      "updatedAt": "2026-12-09T06:39:00Z"
     },
     {
       "name": "perceptron-playground",
@@ -368,21 +373,63 @@
   ],
   "issues": [
     {
-      "repo_name": "ghpm",
-      "issue_number": "28",
-      "title": "[CI Optimization & Hardening]: ghpm",
-      "labels": ""
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "11",
-      "title": "make mkdocs",
-      "labels": "documentation"
+      "repo_name": "second-brain",
+      "issue_number": "243",
+      "title": "https://github.com/chapter-dev-pty-ltd/product-demo-agent-toolkit",
+      "labels": "feature-request"
     },
     {
       "repo_name": "second-brain",
       "issue_number": "232",
       "title": "Set up profile on",
+      "labels": ""
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "11",
+      "title": "Zenodo + Hugging Face automated release (publish_dataset.py)",
+      "labels": ""
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "10",
+      "title": "Automated quarterly report & Theseus UI bridge",
+      "labels": ""
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "9",
+      "title": "Statistical & survival analysis module (analyze_entropy.py)",
+      "labels": ""
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "8",
+      "title": "Full 300-repo scrape & data quality audit",
+      "labels": ""
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "7",
+      "title": "DuckDB + parquet warehouse & license-tiered export",
+      "labels": ""
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "6",
+      "title": "Parallel worker orchestrator & sqlite checkpointing",
+      "labels": ""
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "5",
+      "title": "Stratified 300-repo discovery script (build_corpus.py)",
+      "labels": ""
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "4",
+      "title": "Uniform monthly snapshots & activity telemetry",
       "labels": ""
     },
     {
@@ -408,6 +455,42 @@
       "issue_number": "105",
       "title": "implement radar graph for skills",
       "labels": "enhancement"
+    },
+    {
+      "repo_name": "backpocket",
+      "issue_number": "16",
+      "title": "Add prompt",
+      "labels": ""
+    },
+    {
+      "repo_name": "backpocket",
+      "issue_number": "11",
+      "title": "make mkdocs",
+      "labels": "documentation"
+    },
+    {
+      "repo_name": "journals",
+      "issue_number": "33",
+      "title": "[CI Optimization & Hardening]: journals",
+      "labels": ""
+    },
+    {
+      "repo_name": "WhatsNew",
+      "issue_number": "14",
+      "title": "prep to finalize the project",
+      "labels": "enhancement"
+    },
+    {
+      "repo_name": "WhatsNew",
+      "issue_number": "13",
+      "title": "[CI Optimization & Hardening]: WhatsNew",
+      "labels": ""
+    },
+    {
+      "repo_name": "ghpm",
+      "issue_number": "28",
+      "title": "[CI Optimization & Hardening]: ghpm",
+      "labels": ""
     },
     {
       "repo_name": "Theseus",
@@ -498,12 +581,6 @@
       "issue_number": "3",
       "title": "UI version improvements",
       "labels": "enhancement"
-    },
-    {
-      "repo_name": "journals",
-      "issue_number": "33",
-      "title": "[CI Optimization & Hardening]: journals",
-      "labels": ""
     },
     {
       "repo_name": "uroboro",
@@ -630,24 +707,6 @@
       "issue_number": "1",
       "title": "getting started with basics",
       "labels": "documentation"
-    },
-    {
-      "repo_name": "WhatsNew",
-      "issue_number": "13",
-      "title": "[CI Optimization & Hardening]: WhatsNew",
-      "labels": ""
-    },
-    {
-      "repo_name": "WhatsNew",
-      "issue_number": "12",
-      "title": "adding new feeds",
-      "labels": ""
-    },
-    {
-      "repo_name": "WhatsNew",
-      "issue_number": "7",
-      "title": "Add logic to archive all the news on the yearly basis",
-      "labels": ""
     },
     {
       "repo_name": "lexical-labyrinths",
@@ -822,6 +881,12 @@
       "issue_number": "5",
       "title": "implementing streamlit ui",
       "labels": "enhancement"
+    },
+    {
+      "repo_name": "QuickVU",
+      "issue_number": "31",
+      "title": "Revisit implement some quick wins",
+      "labels": "documentation, enhancement"
     },
     {
       "repo_name": "QuickVU",
@@ -4600,6 +4665,17 @@
       "concentration_pct": 45.1,
       "opened": 0,
       "closed": 16
+    },
+    {
+      "date": "2026-12-12",
+      "iso_week": "2026-W50",
+      "total_repos": 74,
+      "total_issues": 92,
+      "active_repos": 35,
+      "zero_repos": 39,
+      "concentration_pct": 44.6,
+      "opened": 12,
+      "closed": 2
     }
   ]
 }

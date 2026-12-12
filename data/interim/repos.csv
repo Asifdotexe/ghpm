@@ -1,16 +1,18 @@
 name,description,updatedAt
-ghpm,Github project management pipeline,2026-11-07T04:37:11Z
-backpocket,Some scripts that I'd like to keep in my backpocket,2026-10-07T09:04:13Z
-proof-of-paper,"Coding up ML papers from scratch to see if the math works, what details they left out, and if the numbers actually hold up when you run them yourself.",2026-12-05T11:13:59Z
 second-brain,A personal knowledge base and second brain,2026-11-01T12:43:42Z
-yoink,"Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",2026-12-05T13:30:16Z
+theseus-dockyard,The auxiliary repository for Theseus which will be eventually responsible for the data processing that Theseus does 🚧 WIP 🚧,2026-12-12T10:20:07Z
 portfolio," Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",2026-11-02T17:41:33Z
-Theseus,Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.,2026-12-05T14:17:13Z
+backpocket,Some scripts that I'd like to keep in my backpocket,2026-10-07T09:04:13Z
+yoink,"Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",2026-12-05T13:30:16Z
+journals,"Log book of my personal decision making, learnings and mistakes",2026-11-02T06:10:19Z
+WhatsNew,,2026-05-12T17:02:20Z
+ghpm,Github project management pipeline,2026-11-07T04:37:11Z
+proof-of-paper,"Coding up ML papers from scratch to see if the math works, what details they left out, and if the numbers actually hold up when you run them yourself.",2026-12-05T11:13:59Z
+Theseus,Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.,2026-12-11T08:06:32Z
 kya-ray,A contextual understanding layer for your digital world.,2026-11-30T11:10:24Z
 Elenchus,Elenchus is an offline debate analysis and fallacy detection engine designed for live conversations and recorded speech.,2026-10-17T13:07:26Z
 doh,Spark an argument. Realize you’re wrong. Say the word.,2026-11-05T04:40:34Z
 happy-birthday-jivisha,,2026-11-06T15:25:14Z
-journals,"Log book of my personal decision making, learnings and mistakes",2026-11-02T06:10:19Z
 uroboro,Let python eat it's tail and help us understand the code better and faster,2026-10-18T06:05:43Z
 technical-writing,Repository to practice technical writing and update it daily (ideally),2026-10-11T13:38:52Z
 vent,"vent is a CLI and TUI tool designed to identify, collect, and explore developer frustrations across Reddit. By combining automated scraping, heuristic filtering, and an interactive terminal dashboard, vent helps you transform community noise into a structured pipeline of product insights.",2026-08-04T06:13:25Z
@@ -26,14 +28,13 @@ cheek-syndicate,,2026-08-02T18:07:07Z
 getting-rusty,This is the learning repository to contain all the code I write while learning and understanding rust.,2026-07-28T08:15:50Z
 test,,2026-06-18T12:15:24Z
 curly-octo-tribble,,2026-06-14T12:03:44Z
-WhatsNew,,2026-05-12T17:02:20Z
 adam-vs-muon-optimizer,"Comparing the Adam and Muon optimiser based on convergence scaling,  ",2026-04-24T15:45:23Z
 lexical-labyrinths,,2026-04-18T15:49:54Z
 rule-of-5-visualiser,A statistical visualizer for the Rule of Five heuristic.,2026-04-12T08:01:33Z
 claw-code,"The fastest repo in history to surpass 50K stars ⭐, reaching the milestone in just 2 hours after publication. Better Harness Tools that make real things done. Now writing in Rust using oh-my-codex.",2026-04-02T13:13:27Z
 MarkMyBench,Benchmarking random stuff,2026-02-01T05:16:45Z
 Hireoglyphics,The core idea is to create a python application that takes a user's LinkedIn profile and evaluates it against a set of best practices and calculates the Profile Strength score and provide actionable suggestions,2025-08-11T15:06:00Z
-RecommendationHaki,RecommendationHaki is a Python-based anime recommendation system that utilizes natural language processing (NLP) to suggest anime based on user preferences.,2026-02-22T18:31:50Z
+RecommendationHaki,RecommendationHaki is a Python-based anime recommendation system that utilizes natural language processing (NLP) to suggest anime based on user preferences.,2026-12-07T04:51:00Z
 flowchart-library,Place to store mermaid code for flowcharts made for illustrations/visual aid,2026-02-07T15:24:51Z
 TenNine,Score the round before the bell.,2026-02-09T07:45:22Z
 open-see-wee,Repository for storing all my code written while playing around with and learning OpenCV,2026-02-07T15:31:34Z
@@ -49,7 +50,7 @@ deep-learning,,2026-02-01T05:16:32Z
 30-days-with-streamlit,,2026-02-01T05:16:33Z
 healthcare-ai-project,,2026-02-01T05:16:38Z
 tree-logic-extractor,"Convert trained DecisionTree models into NumPy-based rules using np.where/np.select. Extract interpretable, efficient decision logic for quick evaluations. 🚀",2025-02-15T11:53:31Z
-QuickVU,"Quick VU: No-code, data cleaning analysis and visualization tool built on Streamlit. Quickly clean, visualize, explore, and understand data relationships and correlations with ease. Perfect for analysts, business users, and anyone looking to gain data insights—without writing a single line of code.",2026-02-01T05:16:56Z
+QuickVU,"Quick VU: No-code, data cleaning analysis and visualization tool built on Streamlit. Quickly clean, visualize, explore, and understand data relationships and correlations with ease. Perfect for analysts, business users, and anyone looking to gain data insights—without writing a single line of code.",2026-12-09T06:39:00Z
 perceptron-playground,"Implementing perceptron without using built in mathematical libraries like Numpy, Scikit-Learn and Scipy",2026-02-01T05:16:54Z
 customer-satisfaction,,2026-02-01T05:16:51Z
 MNISTify,"Handwritten digit recognition is crucial in computer vision, with applications in form digitization, automated data entry, and postal code recognition. This project uses a Convolutional Neural Network (CNN) trained on the MNIST dataset to accurately recognize digits. A Streamlit app allows users to upload images and view real-time predictions.",2026-02-01T05:16:49Z
