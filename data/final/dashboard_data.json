@@ -1,24 +1,29 @@
 {
   "repos": [
     {
-      "name": "second-brain",
-      "description": "A personal knowledge base and second brain",
-      "updatedAt": "2026-11-01T12:43:42Z"
-    },
-    {
       "name": "theseus-dockyard",
       "description": "The auxiliary repository for Theseus which will be eventually responsible for the data processing that Theseus does \ud83d\udea7 WIP \ud83d\udea7",
-      "updatedAt": "2026-12-12T10:20:07Z"
-    },
-    {
-      "name": "portfolio",
-      "description": " Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",
-      "updatedAt": "2026-11-02T17:41:33Z"
+      "updatedAt": "2026-12-13T14:44:40Z"
     },
     {
       "name": "backpocket",
       "description": "Some scripts that I'd like to keep in my backpocket",
       "updatedAt": "2026-10-07T09:04:13Z"
+    },
+    {
+      "name": "portfolio",
+      "description": " Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",
+      "updatedAt": "2026-12-17T03:58:12Z"
+    },
+    {
+      "name": "ghpm",
+      "description": "Github project management pipeline",
+      "updatedAt": "2026-11-07T04:37:11Z"
+    },
+    {
+      "name": "second-brain",
+      "description": "A personal knowledge base and second brain",
+      "updatedAt": "2026-11-01T12:43:42Z"
     },
     {
       "name": "yoink",
@@ -34,11 +39,6 @@
       "name": "WhatsNew",
       "description": "",
       "updatedAt": "2026-05-12T17:02:20Z"
-    },
-    {
-      "name": "ghpm",
-      "description": "Github project management pipeline",
-      "updatedAt": "2026-11-07T04:37:11Z"
     },
     {
       "name": "proof-of-paper",
@@ -373,6 +373,42 @@
   ],
   "issues": [
     {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "27",
+      "title": "theseus engine goals",
+      "labels": ""
+    },
+    {
+      "repo_name": "backpocket",
+      "issue_number": "11",
+      "title": "make mkdocs",
+      "labels": "documentation"
+    },
+    {
+      "repo_name": "portfolio",
+      "issue_number": "160",
+      "title": "Review this",
+      "labels": ""
+    },
+    {
+      "repo_name": "portfolio",
+      "issue_number": "159",
+      "title": "Publish theseus year end report",
+      "labels": "documentation, enhancement, journals / reports"
+    },
+    {
+      "repo_name": "ghpm",
+      "issue_number": "28",
+      "title": "[CI Optimization & Hardening]: ghpm",
+      "labels": ""
+    },
+    {
+      "repo_name": "second-brain",
+      "issue_number": "245",
+      "title": "49463649802",
+      "labels": "feature-request"
+    },
+    {
       "repo_name": "second-brain",
       "issue_number": "243",
       "title": "https://github.com/chapter-dev-pty-ltd/product-demo-agent-toolkit",
@@ -383,90 +419,6 @@
       "issue_number": "232",
       "title": "Set up profile on",
       "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "11",
-      "title": "Zenodo + Hugging Face automated release (publish_dataset.py)",
-      "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "10",
-      "title": "Automated quarterly report & Theseus UI bridge",
-      "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "9",
-      "title": "Statistical & survival analysis module (analyze_entropy.py)",
-      "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "8",
-      "title": "Full 300-repo scrape & data quality audit",
-      "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "7",
-      "title": "DuckDB + parquet warehouse & license-tiered export",
-      "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "6",
-      "title": "Parallel worker orchestrator & sqlite checkpointing",
-      "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "5",
-      "title": "Stratified 300-repo discovery script (build_corpus.py)",
-      "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "4",
-      "title": "Uniform monthly snapshots & activity telemetry",
-      "labels": ""
-    },
-    {
-      "repo_name": "portfolio",
-      "issue_number": "155",
-      "title": "[CI Optimization & Hardening]: portfolio",
-      "labels": ""
-    },
-    {
-      "repo_name": "portfolio",
-      "issue_number": "135",
-      "title": "Code snippet for public commits per day",
-      "labels": "documentation, enhancement, good first issue, frontend"
-    },
-    {
-      "repo_name": "portfolio",
-      "issue_number": "127",
-      "title": "add public speaking and educator optimisations",
-      "labels": "enhancement, SEO"
-    },
-    {
-      "repo_name": "portfolio",
-      "issue_number": "105",
-      "title": "implement radar graph for skills",
-      "labels": "enhancement"
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "16",
-      "title": "Add prompt",
-      "labels": ""
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "11",
-      "title": "make mkdocs",
-      "labels": "documentation"
     },
     {
       "repo_name": "journals",
@@ -487,76 +439,22 @@
       "labels": ""
     },
     {
-      "repo_name": "ghpm",
-      "issue_number": "28",
-      "title": "[CI Optimization & Hardening]: ghpm",
+      "repo_name": "Theseus",
+      "issue_number": "114",
+      "title": "Consume updated Observatory JSONs (data/observatory/) & automate sync from Asifdotexe/theseus-warehouse",
       "labels": ""
     },
     {
       "repo_name": "Theseus",
-      "issue_number": "110",
-      "title": "[CI Optimization & Hardening]: Theseus",
-      "labels": ""
+      "issue_number": "113",
+      "title": "update the UI and userflow",
+      "labels": "enhancement, refactor, v2.1.0"
     },
     {
       "repo_name": "Theseus",
-      "issue_number": "108",
-      "title": "Provide one-line VM bootstrapping script and updated onboarding documentation",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "107",
-      "title": "Unify configuration management and eliminate public/theseus.config.json drift",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "106",
-      "title": "Build independent tag and release milestone extraction module",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "105",
-      "title": "Create automated repository onboarding CLI (scripts.add_repo)",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "104",
-      "title": "Build secure GitHub authentication setup and credential manager",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "103",
-      "title": "Implement automated engine binary release workflow and smart runtime fallback",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "102",
-      "title": "v2.1.0: Developer Experience Enchancement",
-      "labels": "enhancement, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "75",
-      "title": "make the ui responsive",
-      "labels": "enhancement, ui/ux"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "30",
-      "title": "Star summary",
-      "labels": "enhancement"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "27",
-      "title": "feat: support for local repository paths",
-      "labels": "enhancement"
+      "issue_number": "112",
+      "title": "refactor to ingest theseus-dockyard schema",
+      "labels": "enhancement, refactor, v2.1.0"
     },
     {
       "repo_name": "Elenchus",
@@ -4676,6 +4574,17 @@
       "concentration_pct": 44.6,
       "opened": 12,
       "closed": 2
+    },
+    {
+      "date": "2026-12-19",
+      "iso_week": "2026-W51",
+      "total_repos": 74,
+      "total_issues": 75,
+      "active_repos": 35,
+      "zero_repos": 39,
+      "concentration_pct": 38.7,
+      "opened": 7,
+      "closed": 24
     }
   ]
 }
