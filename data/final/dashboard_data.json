@@ -1,24 +1,29 @@
 {
   "repos": [
     {
-      "name": "theseus-dockyard",
-      "description": "The auxiliary repository for Theseus which will be eventually responsible for the data processing that Theseus does \ud83d\udea7 WIP \ud83d\udea7",
-      "updatedAt": "2026-12-13T14:44:40Z"
-    },
-    {
-      "name": "backpocket",
-      "description": "Some scripts that I'd like to keep in my backpocket",
-      "updatedAt": "2026-10-07T09:04:13Z"
-    },
-    {
       "name": "portfolio",
       "description": " Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",
       "updatedAt": "2026-12-17T03:58:12Z"
     },
     {
+      "name": "Theseus",
+      "description": "Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.",
+      "updatedAt": "2026-12-20T18:14:43Z"
+    },
+    {
+      "name": "theseus-dockyard",
+      "description": "Data engine, Parquet warehouse, and automated publication pipeline for The Theseus Index and the Theseus Web Observatory.",
+      "updatedAt": "2026-12-25T10:28:45Z"
+    },
+    {
       "name": "ghpm",
       "description": "Github project management pipeline",
       "updatedAt": "2026-11-07T04:37:11Z"
+    },
+    {
+      "name": "backpocket",
+      "description": "Some scripts that I'd like to keep in my backpocket",
+      "updatedAt": "2026-10-07T09:04:13Z"
     },
     {
       "name": "second-brain",
@@ -44,11 +49,6 @@
       "name": "proof-of-paper",
       "description": "Coding up ML papers from scratch to see if the math works, what details they left out, and if the numbers actually hold up when you run them yourself.",
       "updatedAt": "2026-12-05T11:13:59Z"
-    },
-    {
-      "name": "Theseus",
-      "description": "Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.",
-      "updatedAt": "2026-12-11T08:06:32Z"
     },
     {
       "name": "kya-ray",
@@ -98,7 +98,7 @@
     {
       "name": "DORA",
       "description": "DORA (Data Oriented Report Automator) automates Exploratory Data Analysis (EDA) to help you effortlessly explore datasets. Generate insightful statistics, visualizations, and reports with just a click! Streamline your data exploration workflow and uncover trends, patterns, and relationships in your data with ease.",
-      "updatedAt": "2026-11-30T03:00:20Z"
+      "updatedAt": "2026-12-21T07:54:38Z"
     },
     {
       "name": "TrueML",
@@ -373,16 +373,10 @@
   ],
   "issues": [
     {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "27",
-      "title": "theseus engine goals",
-      "labels": ""
-    },
-    {
-      "repo_name": "backpocket",
-      "issue_number": "11",
-      "title": "make mkdocs",
-      "labels": "documentation"
+      "repo_name": "portfolio",
+      "issue_number": "171",
+      "title": "buggy tablet view",
+      "labels": "bug, frontend"
     },
     {
       "repo_name": "portfolio",
@@ -391,10 +385,16 @@
       "labels": ""
     },
     {
-      "repo_name": "portfolio",
-      "issue_number": "159",
-      "title": "Publish theseus year end report",
-      "labels": "documentation, enhancement, journals / reports"
+      "repo_name": "theseus-dockyard",
+      "issue_number": "57",
+      "title": "Staged Repo Requests (2026-12)",
+      "labels": "staged-repo-requests"
+    },
+    {
+      "repo_name": "theseus-dockyard",
+      "issue_number": "27",
+      "title": "theseus engine goals",
+      "labels": ""
     },
     {
       "repo_name": "ghpm",
@@ -403,10 +403,10 @@
       "labels": ""
     },
     {
-      "repo_name": "second-brain",
-      "issue_number": "245",
-      "title": "49463649802",
-      "labels": "feature-request"
+      "repo_name": "backpocket",
+      "issue_number": "11",
+      "title": "make mkdocs",
+      "labels": "documentation"
     },
     {
       "repo_name": "second-brain",
@@ -437,24 +437,6 @@
       "issue_number": "13",
       "title": "[CI Optimization & Hardening]: WhatsNew",
       "labels": ""
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "114",
-      "title": "Consume updated Observatory JSONs (data/observatory/) & automate sync from Asifdotexe/theseus-warehouse",
-      "labels": ""
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "113",
-      "title": "update the UI and userflow",
-      "labels": "enhancement, refactor, v2.1.0"
-    },
-    {
-      "repo_name": "Theseus",
-      "issue_number": "112",
-      "title": "refactor to ingest theseus-dockyard schema",
-      "labels": "enhancement, refactor, v2.1.0"
     },
     {
       "repo_name": "Elenchus",
@@ -4585,6 +4567,17 @@
       "concentration_pct": 38.7,
       "opened": 7,
       "closed": 24
+    },
+    {
+      "date": "2026-12-26",
+      "iso_week": "2026-W52",
+      "total_repos": 74,
+      "total_issues": 72,
+      "active_repos": 34,
+      "zero_repos": 40,
+      "concentration_pct": 40.3,
+      "opened": 2,
+      "closed": 5
     }
   ]
 }
