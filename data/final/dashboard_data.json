@@ -1262,6 +1262,17 @@
       "concentration_pct": 43.4,
       "opened": 4,
       "closed": 6
+    },
+    {
+      "date": "2026-12-26",
+      "iso_week": "2026-W52",
+      "total_repos": 103,
+      "total_issues": 113,
+      "active_repos": 48,
+      "zero_repos": 55,
+      "concentration_pct": 43.4,
+      "opened": 0,
+      "closed": 0
     }
   ]
 }
