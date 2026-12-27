@@ -8,11 +8,12 @@ import sys
 from pathlib import Path
 
 from pydantic import ValidationError
-from schema import HistorySnapshot, IssueModel, RepoModel
+from schema import HistorySnapshot, IssueModel, RepoModel, WeeklySummary
 
 REPOS_CSV = Path("data/interim/repos.csv")
 ISSUES_CSV = Path("data/interim/issues.csv")
 HISTORY_JSONL = Path("data/final/history.jsonl")
+SUMMARY_JSON = Path("data/final/weekly_summary.json")
 
 
 def _validate_rows(path: Path, model_cls, is_jsonl: bool, errors: list[str]) -> None:
@@ -40,6 +41,11 @@ def validate_all() -> bool:
     _validate_rows(REPOS_CSV, RepoModel, False, errors)
     _validate_rows(ISSUES_CSV, IssueModel, False, errors)
     _validate_rows(HISTORY_JSONL, HistorySnapshot, True, errors)
+    if SUMMARY_JSON.exists():
+        try:
+            WeeklySummary.model_validate_json(SUMMARY_JSON.read_text(encoding="utf-8"))
+        except ValidationError as e:
+            errors.append(f"{SUMMARY_JSON}: {e}")
 
     if errors:
         print(f"FAILED: {len(errors)} dataset validation error(s) found:")

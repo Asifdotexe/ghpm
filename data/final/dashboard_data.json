@@ -4579,5 +4579,13 @@
       "opened": 2,
       "closed": 5
     }
-  ]
+  ],
+  "summary": {
+    "date": "2026-12-26",
+    "iso_week": "2026-W52",
+    "summary": "Strong week: you knocked down 5 issues while opening 2 (with main backlog in DORA, open-see-wee). At your 4-week burn rate of 6.5 net/week, you will clear all 72 open issues in ~12 weeks (or aim for 6/week to finish in 12 weeks).",
+    "source": "fallback",
+    "model": "",
+    "verified": true
+  }
 }

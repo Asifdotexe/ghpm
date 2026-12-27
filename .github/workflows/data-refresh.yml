@@ -38,6 +38,12 @@ jobs:
           python -c "import json, csv; data = json.load(open('data/interim/repos.json', encoding='utf-8')); keys = ['name', 'description', 'updatedAt']; writer = csv.DictWriter(open('data/interim/repos.csv', 'w', encoding='utf-8', newline=''), fieldnames=keys); writer.writeheader(); writer.writerows(data)"
           uv run code/src/fetch_issues.py
 
+      - name: Generate weekly AI summary
+        env:
+          GEMINI_AI_TOKEN: ${{ secrets.GEMINI_AI_TOKEN }}
+          GH_TOKEN: ${{ secrets.PAT_TOKEN }}
+        run: uv run code/src/summarize_week.py
+
       - name: Build dashboard
         run: uv run code/src/build_dashboard.py
 

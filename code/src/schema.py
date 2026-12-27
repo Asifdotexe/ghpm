@@ -4,7 +4,7 @@ Pydantic schemas and domain invariant validators for ghpm datasets.
 
 import re
 from datetime import datetime
-from typing import Self
+from typing import Literal, Self
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
@@ -32,6 +32,20 @@ class IssueModel(BaseModel):
     labels: str = ""
 
 
+def validate_iso_week(date_str: str, iso_week: str) -> None:
+    """Validate YYYY-Www format and exact calendar coherence with date_str."""
+    if not ISO_WEEK_REGEX.match(iso_week):
+        raise ValueError(f"Invalid iso_week format '{iso_week}', expected YYYY-Www")
+
+    dt = datetime.strptime(date_str, "%Y-%m-%d").date()
+    iso_year, iso_week_num, _ = dt.isocalendar()
+    expected_week = f"{iso_year}-W{iso_week_num:02d}"
+    if iso_week != expected_week:
+        raise ValueError(
+            f"Coherence failure: date '{date_str}' belongs to ISO week '{expected_week}', not '{iso_week}'"
+        )
+
+
 class HistorySnapshot(BaseModel):
     """
     Schema representing a point-in-time weekly velocity and backlog snapshot.
@@ -53,21 +67,9 @@ class HistorySnapshot(BaseModel):
 
     @model_validator(mode="after")
     def validate_domain_invariants(self) -> Self:
-        # 1. Format check
-        if not ISO_WEEK_REGEX.match(self.iso_week):
-            raise ValueError(f"Invalid iso_week format '{self.iso_week}', expected YYYY-Www")
+        validate_iso_week(self.date, self.iso_week)
 
-        # 2. Mathematical coherence between date and ISO week (strptime verifies YYYY-MM-DD)
-        dt = datetime.strptime(self.date, "%Y-%m-%d").date()
-        iso_year, iso_week_num, _ = dt.isocalendar()
-        expected_week = f"{iso_year}-W{iso_week_num:02d}"
-        if self.iso_week != expected_week:
-            raise ValueError(
-                f"Coherence failure: date '{self.date}' belongs to ISO week '{expected_week}', "
-                f"not '{self.iso_week}'"
-            )
-
-        # 3. Stock conservation invariant
+        # Stock conservation invariant
         if (
             self.total_repos is not None
             and self.active_repos is not None
@@ -78,5 +80,30 @@ class HistorySnapshot(BaseModel):
                 f"Stock conservation invariant failed: active_repos ({self.active_repos}) + "
                 f"zero_repos ({self.zero_repos}) != total_repos ({self.total_repos})"
             )
+
+        return self
+
+
+class WeeklySummary(BaseModel):
+    """
+    Schema representing the persisted weekly AI/fallback briefing paragraph.
+    Enforces ISO week coherence and bans em-dashes in rendered UI copy.
+    """
+
+    model_config = ConfigDict(extra="ignore")
+
+    date: str
+    iso_week: str
+    summary: str = Field(..., min_length=10, max_length=500)
+    source: Literal["gemini", "fallback"]
+    model: str = ""
+    verified: bool = True
+
+    @model_validator(mode="after")
+    def validate_summary_invariants(self) -> Self:
+        validate_iso_week(self.date, self.iso_week)
+
+        if "\u2014" in self.summary or "&mdash;" in self.summary:
+            raise ValueError("Summary must not contain em-dashes")
 
         return self

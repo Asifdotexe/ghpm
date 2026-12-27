@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 
 from history import update_history
+from summarize_week import load_or_fallback_summary
 from validate_data import validate_all
 
 REPOS_CSV = Path("data/interim/repos.csv")
@@ -31,12 +32,13 @@ def build_dashboard_data() -> dict:
         issues = list(csv.DictReader(f))
 
     history = update_history(repos, issues)
+    summary = load_or_fallback_summary()
 
-    # Validate all datasets after updating history
+    # Validate all datasets after updating history and summary
     if not validate_all():
         raise RuntimeError("Dataset schema validation failed. Aborting dashboard build.")
 
-    data = {"repos": repos, "issues": issues, "history": history}
+    data = {"repos": repos, "issues": issues, "history": history, "summary": summary.model_dump()}
     OUTPUT_JSON.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_JSON.write_text(json.dumps(data, indent=2), encoding="utf-8")
     print(f"Created {OUTPUT_JSON} ({len(repos)} repos, {len(issues)} issues, {len(history)} snapshots)")
