@@ -334,6 +334,7 @@
   </style>
 </head>
 <body class="min-h-screen font-sans selection:bg-gh-blue/20 selection:text-gh-blue antialiased">
+  <canvas id="bg-dot-grid" aria-hidden="true" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
   <!-- Top Navigation Bar (floating sticky header keeps elevation shadow) -->
   <header class="bg-gh-panel/90 backdrop-blur sticky top-0 z-50 shadow-lg shadow-black/30">
     <div class="max-w-7xl mx-auto px-6 h-14 flex items-center justify-between gap-6">
@@ -357,7 +358,7 @@
     </div>
   </header>
 
-  <main class="max-w-7xl mx-auto px-6 py-12 space-y-12">
+  <main class="relative z-10 max-w-7xl mx-auto px-6 py-12 space-y-12">
 
     <!-- Hero / Birds-eye overview header -->
     <div class="space-y-6">
@@ -1813,76 +1814,12 @@
       } else {
         selectedLabel = lbl;
       }
-      const briefCard = document.getElementById('overview-briefing-card');
-    if (briefCard) {
-      briefCard.addEventListener('pointermove', (e) => {
-        const rect = briefCard.getBoundingClientRect();
-        const cx = rect.width / 2;
-        const cy = rect.height / 2;
-        const dx = (e.clientX - rect.left) - cx;
-        const dy = (e.clientY - rect.top) - cy;
-        const kx = dx !== 0 ? cx / Math.abs(dx) : Infinity;
-        const ky = dy !== 0 ? cy / Math.abs(dy) : Infinity;
-        const edge = Math.min(Math.max(1 / Math.min(kx, ky), 0), 1);
-        briefCard.style.setProperty('--edge-proximity', (edge * 100).toFixed(3));
-      });
-      briefCard.addEventListener('pointerleave', () => {
-        briefCard.style.setProperty('--edge-proximity', '75');
-      });
-    }
-
-    document.querySelectorAll('.spotlight-card').forEach(card => {
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--sx', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--sy', `${e.clientY - rect.top}px`);
-      });
-    });
-
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', (e) => triggerClickSpark(e));
-    });
-
-    renderDashboard();
-    positionVelThumb(document.getElementById(`vel-btn-${currentVelocityGranularity}`));
-    window.addEventListener('resize', () => positionVelThumb(document.getElementById(`vel-btn-${currentVelocityGranularity}`)));
+      renderDashboard();
     }
 
     function clearLabelFilter() {
       selectedLabel = null;
-      const briefCard = document.getElementById('overview-briefing-card');
-    if (briefCard) {
-      briefCard.addEventListener('pointermove', (e) => {
-        const rect = briefCard.getBoundingClientRect();
-        const cx = rect.width / 2;
-        const cy = rect.height / 2;
-        const dx = (e.clientX - rect.left) - cx;
-        const dy = (e.clientY - rect.top) - cy;
-        const kx = dx !== 0 ? cx / Math.abs(dx) : Infinity;
-        const ky = dy !== 0 ? cy / Math.abs(dy) : Infinity;
-        const edge = Math.min(Math.max(1 / Math.min(kx, ky), 0), 1);
-        briefCard.style.setProperty('--edge-proximity', (edge * 100).toFixed(3));
-      });
-      briefCard.addEventListener('pointerleave', () => {
-        briefCard.style.setProperty('--edge-proximity', '75');
-      });
-    }
-
-    document.querySelectorAll('.spotlight-card').forEach(card => {
-      card.addEventListener('mousemove', (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--sx', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--sy', `${e.clientY - rect.top}px`);
-      });
-    });
-
-    document.querySelectorAll('.filter-btn').forEach(btn => {
-      btn.addEventListener('click', (e) => triggerClickSpark(e));
-    });
-
-    renderDashboard();
-    positionVelThumb(document.getElementById(`vel-btn-${currentVelocityGranularity}`));
-    window.addEventListener('resize', () => positionVelThumb(document.getElementById(`vel-btn-${currentVelocityGranularity}`)));
+      renderDashboard();
     }
 
     function searchRepo(name) {
@@ -1977,6 +1914,98 @@
       btn.addEventListener('click', (e) => triggerClickSpark(e));
     });
 
+    function initDotGrid() {
+      const canvas = document.getElementById('bg-dot-grid');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+
+      const gap = 28;
+      const baseRadius = 1.1;
+      const proximity = 120;
+      let width = 0;
+      let height = 0;
+      let dots = [];
+      const pointer = { x: -9999, y: -9999 };
+      let rafId = 0;
+
+      const buildGrid = () => {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.floor(width * dpr);
+        canvas.height = Math.floor(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        dots = [];
+        const offsetX = (width % gap) / 2;
+        const offsetY = (height % gap) / 2;
+        for (let y = offsetY; y < height; y += gap) {
+          for (let x = offsetX; x < width; x += gap) {
+            dots.push({ ox: x, oy: y, x, y, vx: 0, vy: 0 });
+          }
+        }
+      };
+
+      const draw = () => {
+        ctx.clearRect(0, 0, width, height);
+        const reduced = prefersReducedMotion();
+        for (let i = 0; i < dots.length; i++) {
+          const d = dots[i];
+          let t = 0;
+          if (!reduced) {
+            const dx = d.ox - pointer.x;
+            const dy = d.oy - pointer.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist < proximity && dist > 0.01) {
+              t = 1 - dist / proximity;
+              const push = t * 5;
+              d.vx += ((d.ox + (dx / dist) * push) - d.x) * 0.18;
+              d.vy += ((d.oy + (dy / dist) * push) - d.y) * 0.18;
+            } else {
+              d.vx += (d.ox - d.x) * 0.12;
+              d.vy += (d.oy - d.y) * 0.12;
+            }
+            d.vx *= 0.78;
+            d.vy *= 0.78;
+            d.x += d.vx;
+            d.y += d.vy;
+          }
+          ctx.beginPath();
+          ctx.arc(d.x, d.y, baseRadius + t * 0.9, 0, Math.PI * 2);
+          ctx.fillStyle = t > 0.05
+            ? `rgba(88, 166, 255, ${(0.22 + t * 0.45).toFixed(3)})`
+            : 'rgba(139, 148, 158, 0.16)';
+          ctx.fill();
+        }
+        if (!reduced && !document.hidden) {
+          rafId = requestAnimationFrame(draw);
+        } else {
+          rafId = 0;
+        }
+      };
+
+      buildGrid();
+      draw();
+
+      window.addEventListener('resize', () => {
+        buildGrid();
+        if (!rafId) draw();
+      });
+      window.addEventListener('pointermove', (e) => {
+        pointer.x = e.clientX;
+        pointer.y = e.clientY;
+        if (!rafId && !prefersReducedMotion()) draw();
+      }, { passive: true });
+      window.addEventListener('pointerleave', () => {
+        pointer.x = -9999;
+        pointer.y = -9999;
+      });
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && !rafId && !prefersReducedMotion()) draw();
+      });
+    }
+
+    initDotGrid();
     renderDashboard();
     positionVelThumb(document.getElementById(`vel-btn-${currentVelocityGranularity}`));
     window.addEventListener('resize', () => positionVelThumb(document.getElementById(`vel-btn-${currentVelocityGranularity}`)));
