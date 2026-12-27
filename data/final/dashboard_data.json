@@ -1,9 +1,14 @@
 {
   "repos": [
     {
-      "name": "portfolio",
-      "description": " Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",
-      "updatedAt": "2026-12-17T03:58:12Z"
+      "name": "rule-of-5-visualiser",
+      "description": "A statistical visualizer for the Rule of Five heuristic.",
+      "updatedAt": "2026-04-12T08:01:33Z"
+    },
+    {
+      "name": "monte-carlo-simulation",
+      "description": "",
+      "updatedAt": "2026-02-01T05:17:56Z"
     },
     {
       "name": "Theseus",
@@ -19,6 +24,16 @@
       "name": "ghpm",
       "description": "Github project management pipeline",
       "updatedAt": "2026-11-07T04:37:11Z"
+    },
+    {
+      "name": "haj",
+      "description": "",
+      "updatedAt": "2026-12-26T07:57:10Z"
+    },
+    {
+      "name": "portfolio",
+      "description": " Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",
+      "updatedAt": "2026-12-17T03:58:12Z"
     },
     {
       "name": "backpocket",
@@ -151,16 +166,6 @@
       "updatedAt": "2026-04-24T15:45:23Z"
     },
     {
-      "name": "lexical-labyrinths",
-      "description": "",
-      "updatedAt": "2026-04-18T15:49:54Z"
-    },
-    {
-      "name": "rule-of-5-visualiser",
-      "description": "A statistical visualizer for the Rule of Five heuristic.",
-      "updatedAt": "2026-04-12T08:01:33Z"
-    },
-    {
       "name": "claw-code",
       "description": "The fastest repo in history to surpass 50K stars \u2b50, reaching the milestone in just 2 hours after publication. Better Harness Tools that make real things done. Now writing in Rust using oh-my-codex.",
       "updatedAt": "2026-04-02T13:13:27Z"
@@ -193,7 +198,7 @@
     {
       "name": "open-see-wee",
       "description": "Repository for storing all my code written while playing around with and learning OpenCV",
-      "updatedAt": "2026-02-07T15:31:34Z"
+      "updatedAt": "2026-12-27T08:33:02Z"
     },
     {
       "name": "WhatsTheSource",
@@ -301,11 +306,6 @@
       "updatedAt": "2026-02-01T05:17:57Z"
     },
     {
-      "name": "monte-carlo-simulation",
-      "description": "",
-      "updatedAt": "2026-02-01T05:17:56Z"
-    },
-    {
       "name": "MachineLearns",
       "description": "Welcome to the Machine Learning Projects repository! This repository serves as a central hub for all of my projects related to Machine Learning. Here, you'll find a collection of projects, code samples, and resources that explore various aspects of machine learning and its modeling.",
       "updatedAt": "2026-02-09T07:46:38Z"
@@ -373,24 +373,6 @@
   ],
   "issues": [
     {
-      "repo_name": "portfolio",
-      "issue_number": "171",
-      "title": "buggy tablet view",
-      "labels": "bug, frontend"
-    },
-    {
-      "repo_name": "portfolio",
-      "issue_number": "160",
-      "title": "Review this",
-      "labels": ""
-    },
-    {
-      "repo_name": "theseus-dockyard",
-      "issue_number": "57",
-      "title": "Staged Repo Requests (2026-12)",
-      "labels": "staged-repo-requests"
-    },
-    {
       "repo_name": "theseus-dockyard",
       "issue_number": "27",
       "title": "theseus engine goals",
@@ -400,6 +382,18 @@
       "repo_name": "ghpm",
       "issue_number": "28",
       "title": "[CI Optimization & Hardening]: ghpm",
+      "labels": ""
+    },
+    {
+      "repo_name": "portfolio",
+      "issue_number": "171",
+      "title": "buggy tablet view",
+      "labels": "bug, frontend"
+    },
+    {
+      "repo_name": "portfolio",
+      "issue_number": "160",
+      "title": "Review this",
       "labels": ""
     },
     {
@@ -577,34 +571,10 @@
       "labels": "enhancement"
     },
     {
-      "repo_name": "benchmark-inflation-simulator",
-      "issue_number": "1",
-      "title": "[CI Optimization & Hardening]: benchmark-inflation-simulator",
-      "labels": ""
-    },
-    {
       "repo_name": "getting-rusty",
       "issue_number": "1",
       "title": "getting started with basics",
       "labels": "documentation"
-    },
-    {
-      "repo_name": "lexical-labyrinths",
-      "issue_number": "1",
-      "title": "set-up and mvp",
-      "labels": ""
-    },
-    {
-      "repo_name": "rule-of-5-visualiser",
-      "issue_number": "5",
-      "title": "[CI Optimization & Hardening]: rule-of-5-visualiser",
-      "labels": ""
-    },
-    {
-      "repo_name": "rule-of-5-visualiser",
-      "issue_number": "3",
-      "title": "implement visualisation",
-      "labels": "enhancement"
     },
     {
       "repo_name": "MarkMyBench",
@@ -617,12 +587,6 @@
       "issue_number": "3",
       "title": "pandas vs polars",
       "labels": ""
-    },
-    {
-      "repo_name": "Hireoglyphics",
-      "issue_number": "9",
-      "title": "mvp",
-      "labels": "enhancement"
     },
     {
       "repo_name": "RecommendationHaki",
@@ -721,48 +685,6 @@
       "labels": "documentation"
     },
     {
-      "repo_name": "PlateScribe",
-      "issue_number": "20",
-      "title": "enchaning the model output",
-      "labels": ""
-    },
-    {
-      "repo_name": "StoDir",
-      "issue_number": "45",
-      "title": "Use Cython for train.py",
-      "labels": "enhancement"
-    },
-    {
-      "repo_name": "StoDir",
-      "issue_number": "43",
-      "title": "data acquisition",
-      "labels": ""
-    },
-    {
-      "repo_name": "StoDir",
-      "issue_number": "40",
-      "title": "Portfolio Generalization",
-      "labels": "enhancement"
-    },
-    {
-      "repo_name": "reinventing-the-wheel",
-      "issue_number": "1",
-      "title": "tokenizer",
-      "labels": ""
-    },
-    {
-      "repo_name": "deep-learning",
-      "issue_number": "8",
-      "title": "ann-practice",
-      "labels": ""
-    },
-    {
-      "repo_name": "tree-logic-extractor",
-      "issue_number": "5",
-      "title": "implementing streamlit ui",
-      "labels": "enhancement"
-    },
-    {
       "repo_name": "QuickVU",
       "issue_number": "31",
       "title": "Revisit implement some quick wins",
@@ -778,30 +700,6 @@
       "repo_name": "QuickVU",
       "issue_number": "29",
       "title": "model selection",
-      "labels": ""
-    },
-    {
-      "repo_name": "customer-satisfaction",
-      "issue_number": "8",
-      "title": "deployment",
-      "labels": ""
-    },
-    {
-      "repo_name": "ThreadRace",
-      "issue_number": "3",
-      "title": "fixing directory structure",
-      "labels": ""
-    },
-    {
-      "repo_name": "monte-carlo-simulation",
-      "issue_number": "3",
-      "title": "martingale strategy",
-      "labels": ""
-    },
-    {
-      "repo_name": "AsiFunctions",
-      "issue_number": "9",
-      "title": "formatting improvements",
       "labels": ""
     }
   ],
@@ -4569,21 +4467,21 @@
       "closed": 24
     },
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "iso_week": "2026-W52",
       "total_repos": 74,
-      "total_issues": 72,
-      "active_repos": 34,
-      "zero_repos": 40,
-      "concentration_pct": 40.3,
-      "opened": 2,
-      "closed": 5
+      "total_issues": 55,
+      "active_repos": 21,
+      "zero_repos": 53,
+      "concentration_pct": 52.7,
+      "opened": 0,
+      "closed": 17
     }
   ],
   "summary": {
     "date": "2026-12-26",
     "iso_week": "2026-W52",
-    "summary": "Strong week: you knocked down 5 issues while opening 2 (with main backlog in DORA, open-see-wee). At your 4-week burn rate of 6.5 net/week, you will clear all 72 open issues in ~12 weeks (or aim for 6/week to finish in 12 weeks).",
+    "summary": "Strong week: you knocked down 5 issues while opening 2 (with main backlog in DORA, open-see-wee). At your 4-week burn rate of 6.5 net/week, you will clear all 55 open issues in ~9 weeks (or aim for 5/week to finish in 12 weeks).",
     "source": "fallback",
     "model": "",
     "verified": true

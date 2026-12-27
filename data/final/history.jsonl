@@ -340,4 +340,4 @@
 {"date": "2026-12-05", "iso_week": "2026-W49", "total_repos": 73, "total_issues": 82, "active_repos": 34, "zero_repos": 39, "concentration_pct": 45.1, "opened": 0, "closed": 16}
 {"date": "2026-12-12", "iso_week": "2026-W50", "total_repos": 74, "total_issues": 92, "active_repos": 35, "zero_repos": 39, "concentration_pct": 44.6, "opened": 12, "closed": 2}
 {"date": "2026-12-19", "iso_week": "2026-W51", "total_repos": 74, "total_issues": 75, "active_repos": 35, "zero_repos": 39, "concentration_pct": 38.7, "opened": 7, "closed": 24}
-{"date": "2026-12-26", "iso_week": "2026-W52", "total_repos": 74, "total_issues": 72, "active_repos": 34, "zero_repos": 40, "concentration_pct": 40.3, "opened": 2, "closed": 5}
+{"date": "2026-12-27", "iso_week": "2026-W52", "total_repos": 74, "total_issues": 55, "active_repos": 21, "zero_repos": 53, "concentration_pct": 52.7, "opened": 0, "closed": 17}

@@ -1,8 +1,11 @@
 name,description,updatedAt
-portfolio," Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",2026-12-17T03:58:12Z
+rule-of-5-visualiser,A statistical visualizer for the Rule of Five heuristic.,2026-04-12T08:01:33Z
+monte-carlo-simulation,,2026-02-01T05:17:56Z
 Theseus,Does a codebase remain the same if every line is replaced? A monthly pulse on software entropy.,2026-12-20T18:14:43Z
 theseus-dockyard,"Data engine, Parquet warehouse, and automated publication pipeline for The Theseus Index and the Theseus Web Observatory.",2026-12-25T10:28:45Z
 ghpm,Github project management pipeline,2026-11-07T04:37:11Z
+haj,,2026-12-26T07:57:10Z
+portfolio," Personal portfolio of Asif Sayyed, Data Science Specialist. A fast, statically generated website optimized for AI Search (GEO) and built with HTML, CSS, JS, and Python automation.",2026-12-17T03:58:12Z
 backpocket,Some scripts that I'd like to keep in my backpocket,2026-10-07T09:04:13Z
 second-brain,A personal knowledge base and second brain,2026-11-01T12:43:42Z
 yoink,"Yoink is a CLI tool that packs a codebase into a single Markdown file for LLM context, with comment stripping, secret masking, and dependency graphs.",2026-12-05T13:30:16Z
@@ -29,15 +32,13 @@ getting-rusty,This is the learning repository to contain all the code I write wh
 test,,2026-06-18T12:15:24Z
 curly-octo-tribble,,2026-06-14T12:03:44Z
 adam-vs-muon-optimizer,"Comparing the Adam and Muon optimiser based on convergence scaling,  ",2026-04-24T15:45:23Z
-lexical-labyrinths,,2026-04-18T15:49:54Z
-rule-of-5-visualiser,A statistical visualizer for the Rule of Five heuristic.,2026-04-12T08:01:33Z
 claw-code,"The fastest repo in history to surpass 50K stars ⭐, reaching the milestone in just 2 hours after publication. Better Harness Tools that make real things done. Now writing in Rust using oh-my-codex.",2026-04-02T13:13:27Z
 MarkMyBench,Benchmarking random stuff,2026-02-01T05:16:45Z
 Hireoglyphics,The core idea is to create a python application that takes a user's LinkedIn profile and evaluates it against a set of best practices and calculates the Profile Strength score and provide actionable suggestions,2025-08-11T15:06:00Z
 RecommendationHaki,RecommendationHaki is a Python-based anime recommendation system that utilizes natural language processing (NLP) to suggest anime based on user preferences.,2026-12-07T04:51:00Z
 flowchart-library,Place to store mermaid code for flowcharts made for illustrations/visual aid,2026-02-07T15:24:51Z
 TenNine,Score the round before the bell.,2026-02-09T07:45:22Z
-open-see-wee,Repository for storing all my code written while playing around with and learning OpenCV,2026-02-07T15:31:34Z
+open-see-wee,Repository for storing all my code written while playing around with and learning OpenCV,2026-12-27T08:33:02Z
 WhatsTheSource,,2026-02-01T05:15:51Z
 LittleLogger,"A lightweight, zero-setup decorator for logging ML experiments to a JSONL file. This tool is for the solo data scientist, student, or hobbyist in a Jupyter Notebook who just wants to keep track of their experiments without setting up a database or heavy framework.",2026-02-09T07:45:25Z
 playground-repo,,2026-02-01T05:15:56Z
@@ -59,7 +60,6 @@ mumbai-property-price-prediction-model,The objective of this project is to apply
 ScalaPlayground,"A repository to dump and share Scala code snippets, experiments, and practice exercises.",2026-02-01T05:18:05Z
 axios-mockapi-contactlist,Contact Manager App | Demonstrating CRUD operation using Axios with the help of MockAPI | React Project,2026-02-09T07:46:37Z
 SpamDetection,,2026-02-01T05:17:57Z
-monte-carlo-simulation,,2026-02-01T05:17:56Z
 MachineLearns,"Welcome to the Machine Learning Projects repository! This repository serves as a central hub for all of my projects related to Machine Learning. Here, you'll find a collection of projects, code samples, and resources that explore various aspects of machine learning and its modeling.",2026-02-09T07:46:38Z
 fake-news-detection-model,,2026-02-01T05:17:51Z
 AsiFunctions,"This repository contains a collection of my user-defined functions designed for reuse across various projects, enhancing efficiency by providing easily repurposable code.",2026-02-01T05:17:52Z
